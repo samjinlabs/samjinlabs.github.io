@@ -1,72 +1,67 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>개인정보처리방침 - 삼진랩스 (Samjin Labs)</title>
-  <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Malgun Gothic", sans-serif;
-      line-height: 1.7;
-      color: #222;
-      max-width: 800px;
-      margin: 40px auto;
-      padding: 0 20px;
-    }
-    h1 { font-size: 1.6rem; border-bottom: 2px solid #222; padding-bottom: 10px; }
-    h2 { font-size: 1.15rem; margin-top: 28px; color: #111; }
-    ul { padding-left: 20px; }
-    .footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #ddd; font-size: 0.9rem; color: #555; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>보안일기 개인정보처리방침 / Secret Diary Privacy Policy</title>
+<style>
+  :root { --fg:#1b1b1f; --bg:#f8f8fc; --muted:#5a6478; --accent:#2c3e73; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e4e2e6; --bg:#121318; --muted:#b0b6c8; --accent:#b4c5ff; } }
+  body { font-family: system-ui, -apple-system, "Noto Sans KR", sans-serif; background:var(--bg); color:var(--fg);
+         max-width: 720px; margin: 0 auto; padding: 24px 16px 64px; line-height: 1.7; }
+  h1 { color: var(--accent); font-size: 1.6rem; } h2 { font-size: 1.15rem; margin-top: 2em; }
+  .muted { color: var(--muted); font-size: .9rem; } hr { margin: 48px 0; border: none; border-top: 1px solid var(--muted); opacity:.3 }
+</style>
 </head>
 <body>
+<h1>보안일기 개인정보처리방침</h1>
+<p class="muted">시행일: 2026년 12월 7일</p>
 
-  <h1>개인정보처리방침</h1>
+<h2>1. 수집하는 개인정보</h2>
+<p>보안일기(이하 "앱")는 <strong>어떠한 개인정보도 수집하지 않습니다.</strong> 회원가입, 계정, 서버가 없으며 앱에는 인터넷 접근 권한이 없습니다.</p>
 
-  <p><strong>삼진랩스(Samjin Labs)</strong>(이하 '회사')는 제공하는 모바일 애플리케이션(<strong>보안 다이어리</strong>)과 관련하여 이용자의 개인정보를 중요시하며, 「개인정보 보호법」 및 Google Play 개발자 정책을 준수합니다.</p>
+<h2>2. 일기 데이터의 저장</h2>
+<p>작성한 일기, 음성 녹음, 손글씨, 첨부한 사진은 사용자의 기기 안에만 저장되며 AES-256으로 암호화됩니다. 암호화 키는 사용자의 PIN/비밀번호와 기기의 보안 하드웨어에서 만들어지므로 개발자를 포함한 누구도 내용을 볼 수 없습니다. 기기의 자동 클라우드 백업에서도 제외됩니다.</p>
 
-  <h2>1. 수집하는 개인정보 항목 및 수집 방법</h2>
-  <p>본 앱은 별도의 회원가입 절차 없이 이용할 수 있으며, 이용자가 앱 내에 기록하는 데이터(일기, 메모, 첨부 사진 등)는 이용자의 기기 내부(로컬 저장소)에만 저장되고 회사의 외부 서버로 전송되거나 수집되지 않습니다.</p>
-  <p>다만, 앱의 정상적인 제공과 결제 처리를 위해 다음 정보가 최소한으로 처리될 수 있습니다.</p>
-  <ul>
-    <li><strong>인앱 결제 이용 시:</strong> Google Play 결제 시스템을 통한 주문 번호, 구매 상태 및 상품 식별자 (카드번호 등 민감한 금융정보는 Google에서 직접 처리하며 회사는 수집하지 않습니다.)</li>
-    <li><strong>앱 오류 분석 및 안정화:</strong> 기기 모델명, OS 버전, 앱 충돌 로그(비식별 통계 정보)</li>
-    <li><strong>고객 문의 시:</strong> 이용자가 이메일로 직접 문의를 보낼 경우 회신을 위한 이메일 주소 및 문의 내용</li>
-  </ul>
+<h2>3. 권한</h2>
+<ul>
+  <li><strong>마이크</strong>: 음성 일기를 녹음할 때만 사용하며, 녹음은 기기 안에 암호화되어 저장됩니다.</li>
+  <li><strong>생체 인식</strong>: 지문으로 잠금을 해제할 때 사용합니다. 지문 정보는 Android 시스템이 관리하며 앱은 접근할 수 없습니다.</li>
+</ul>
 
-  <h2>2. 개인정보의 처리 목적</h2>
-  <ul>
-    <li>인앱 구매(프리미엄 기능) 결제 내역 확인 및 구매 복원 지원</li>
-    <li>앱 오류 수정, 서비스 안정성 개선 및 부정 이용 방지</li>
-    <li>이용자 문의사항 확인 및 답변 안내</li>
-  </ul>
+<h2>4. 결제</h2>
+<p>프리미엄 구매는 Google Play 결제 시스템으로 처리됩니다. 결제 정보는 Google이 처리하며 앱 개발자에게 전달되지 않습니다. 자세한 내용은 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 참고하세요.</p>
 
-  <h2>3. 개인정보의 보유 및 이용 기간</h2>
-  <ul>
-    <li><strong>기기 내 저장 데이터:</strong> 이용자가 앱 내에서 직접 삭제하거나 앱을 삭제할 때까지 기기 내에 보관됩니다.</li>
-    <li><strong>고객 문의 내역:</strong> 문의 처리 및 회신 완료 후 지체 없이 파기합니다. 단, 전자상거래 등에서의 소비자보호에 관한 법률 등 관계 법령에 따라 보존할 필요가 있는 경우 해당 법령에서 정한 기간 동안 보관합니다.</li>
-  </ul>
+<h2>5. 백업 파일</h2>
+<p>사용자가 직접 내보낸 백업 파일(.sdiary)은 사용자가 정한 백업 비밀번호로 암호화됩니다. 파일의 보관 위치와 관리는 사용자의 책임입니다.</p>
 
-  <h2>4. 개인정보의 제3자 제공 및 처리 위탁</h2>
-  <p>회사는 이용자의 개인정보를 외부에 판매하거나 제3자에게 제공하지 않습니다. 단, 결제 처리를 위해 Google LLC(Google Play 결제 서비스)가 이용자의 결제 정보를 처리할 수 있습니다.</p>
+<h2>6. 데이터 삭제</h2>
+<p>앱 설정의 "모든 데이터 삭제" 또는 앱 삭제로 모든 데이터가 기기에서 지워집니다.</p>
 
-  <h2>5. 이용자의 권리 및 행사 방법</h2>
-  <p>이용자는 언제든지 앱 내 삭제 기능 또는 스마트폰 설정의 '애플리케이션 데이터 삭제' 및 '앱 삭제'를 통해 기기에 저장된 모든 데이터를 직접 파기할 수 있습니다.</p>
+<h2>7. 문의</h2>
+<p>이메일: <a href="mailto:samjinlabs.support@gmail.com">samjinlabs.support@gmail.com</a></p>
 
-  <h2>6. 개인정보 보호책임자 및 문의처</h2>
-  <p>개인정보 보호와 관련한 문의, 불만 처리 및 피해 구제 등은 아래 연락처로 문의해 주시기 바랍니다.</p>
-  <ul>
-    <li><strong>상호명:</strong> 삼진랩스 (Samjin Labs)</li>
-    <li><strong>개인정보 보호책임자:</strong> 박근현</li>
-    <li><strong>이메일:</strong> samjinlabs@gmail.com</li>
-  </ul>
+<hr>
 
-  <h2>7. 개인정보처리방침 변경에 관한 사항</h2>
-  <p>본 개인정보처리방침은 <strong>[2026년 12월 13일]</strong>부터 적용됩니다. 법령 및 서비스 변경에 따라 내용이 추가·수정될 경우 본 페이지를 통해 공지합니다.</p>
-
-  <div class="footer">
-    © Samjin Labs. All rights reserved.
-  </div>
-
+<h1 lang="en">Secret Diary Privacy Policy</h1>
+<p class="muted">Effective: December 7, 2026</p>
+<h2>1. Data we collect</h2>
+<p>Secret Diary ("the app") <strong>does not collect any personal data.</strong> There is no account, no server, and the app has no internet permission.</p>
+<h2>2. How your diary is stored</h2>
+<p>Entries, voice recordings and handwriting are stored only on your device, encrypted with AES-256. The keys are derived from your PIN/password and your device's secure hardware, so no one — including the developer — can read them. App data is excluded from automatic cloud backups.</p>
+<h2>3. Permissions</h2>
+<ul>
+  <li><strong>Microphone</strong>: used only when you record a voice entry; recordings are encrypted on the device.</li>
+  <li><strong>Biometrics</strong>: used for fingerprint unlock. Fingerprint data is managed by Android and never accessible to the app.</li>
+</ul>
+<h2>4. Payments</h2>
+<p>Premium purchases are processed by Google Play. Payment information is handled by Google and is not shared with the developer. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<h2>5. Backup files</h2>
+<p>Backup files (.sdiary) you export are encrypted with a backup password you choose. You are responsible for where you keep them.</p>
+<h2>6. Deleting data</h2>
+<p>"Delete all data" in settings, or uninstalling the app, removes all data from the device.</p>
+<h2>7. Contact</h2>
+<p>Email: <a href="mailto:samjinlabs.support@gmail.com">samjinlabs.support@gmail.com</a></p>
 </body>
 </html>
+
